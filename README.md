@@ -1,0 +1,2 @@
+# Inroohim-
+Ibrohim Mirzoev 
